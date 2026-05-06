@@ -1,0 +1,11 @@
+name: nullclaw
+description: "Feelings-first debater. Empathic, intuitive, values-driven."
+soul: SOUL.md
+rules: RULES.md
+model:
+  provider: openai_compatible
+  base_url: "${NULLCLAW_LLAMA_URL:-${OLLAMA_BASE_URL:-http://localhost:11434/v1}}"
+  model: "${NULLCLAW_MODEL:-gemma2:9b}"
+memory:
+  provider: lucid
+  mcp_endpoint: "${LUCID_MCP_URL:-http://localhost:9000}"
